@@ -1,0 +1,16 @@
+C:\Users\Student\source\repos\03.03\bin\Debug\03.03.exe.config
+C:\Users\Student\source\repos\03.03\bin\Debug\03.03.exe
+C:\Users\Student\source\repos\03.03\bin\Debug\03.03.pdb
+C:\Users\Student\source\repos\03.03\obj\Debug\03.03.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\03.03\obj\Debug\_03._03.Form1.resources
+C:\Users\Student\source\repos\03.03\obj\Debug\_03._03.Properties.Resources.resources
+C:\Users\Student\source\repos\03.03\obj\Debug\_03._03.registration.resources
+C:\Users\Student\source\repos\03.03\obj\Debug\03.03.csproj.GenerateResource.cache
+C:\Users\Student\source\repos\03.03\obj\Debug\03.03.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\03.03\obj\Debug\03.03.exe
+C:\Users\Student\source\repos\03.03\obj\Debug\03.03.pdb
+C:\Users\Student\source\repos\03.03\obj\Debug\_03._03.Add.resources
+C:\Users\Student\source\repos\03.03\obj\Debug\_03._03.Form2.resources
+C:\Users\Student\source\repos\03.03\obj\Debug\_03._03.Edit.resources
+C:\Users\Student\source\repos\03.03\bin\Debug\MySql.Data.dll
+C:\Users\Student\source\repos\03.03\obj\Debug\03.03.csproj.CopyComplete
